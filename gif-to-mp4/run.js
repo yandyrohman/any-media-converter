@@ -23,8 +23,8 @@ function gifToMp4(gifName, mp4Name) {
 }
 
 function run() {
-  for(let i = 1; i < 9; i++) {
-    gifToMp4(`./input/${i}.gif`, `./ouput/${i}.mp4`)
+  for(let i = 1; i < 8; i++) {
+    gifToMp4(`./input/${i}.gif`, `./output/${i}.mp4`)
   }
 }
 
